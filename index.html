@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071014">
+  <meta name="description" content="A static site built to demonstrate DePloyee, an Android web server that deploys straight from GitHub.">
+  <title>Deployed with DePloyee</title>
+  <link rel="icon" href="assets/deployee.png" type="image/png">
+  <link rel="stylesheet" href="styles.css">
+  <script src="demo.js" defer></script>
+</head>
+<body>
+  <header class="site-header shell">
+    <a class="brand" href="./" aria-label="DePloyee demo home">
+      <img src="assets/deployee.png" alt="" width="40" height="40">
+      DePloyee
+    </a>
+    <a class="nav-link" href="https://github.com/Rachit-Tiwari-7/Deployee-test">Demo source <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main class="shell">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="intro">
+        <p class="eyebrow">Android hosting demo</p>
+        <h1 id="hero-title">Deployed with <span>DePloyee.</span></h1>
+        <p class="lead">A GitHub repo becomes a real website, with an Android phone doing the serving.</p>
+        <div class="actions">
+          <button class="primary" id="probe-button" type="button" hidden>
+            <span class="button-icon" aria-hidden="true">↗</span> Test this connection
+          </button>
+          <a class="text-link" href="#how-it-works">How it works <span aria-hidden="true">↓</span></a>
+        </div>
+        <div class="result" id="probe-result" role="status" hidden></div>
+      </div>
+
+      <div class="diagram" id="diagram" aria-hidden="true">
+        <div class="field"></div>
+        <div class="ring ring-outer"></div>
+        <div class="ring ring-inner"></div>
+        <div class="signal signal-in"><i></i></div>
+        <div class="signal signal-out"><i></i></div>
+        <div class="node node-source"><span class="node-icon">&lt;/&gt;</span><span>GitHub</span></div>
+        <div class="node node-browser"><span class="node-icon">↗</span><span>Browser</span></div>
+        <div class="phone">
+          <div class="screen">
+            <span class="camera"></span>
+            <img class="screen-logo" src="assets/deployee.png" alt="" width="120" height="120">
+            <span class="screen-name">DePloyee</span>
+            <span class="screen-role"><i></i> Android server</span>
+            <span class="home-bar"></span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="flow" id="how-it-works" aria-labelledby="flow-title">
+      <h2 id="flow-title">From repo to browser</h2>
+      <dl>
+        <div><dt>GitHub</dt><dd>DePloyee downloads the selected branch and finds the site files.</dd></div>
+        <div><dt>Android phone</dt><dd>The app serves the HTML, styles, and assets from the phone.</dd></div>
+        <div><dt>Browser</dt><dd>With Public HTTPS enabled, a tunnel takes the request back to the phone.</dd></div>
+      </dl>
+    </section>
+  </main>
+
+  <footer class="site-footer shell">
+    <span>DePloyee · Static site demo</span>
+    <a class="nav-link" href="https://github.com/Rachit-Tiwari-7/Deployee">View the Android app <span aria-hidden="true">↗</span></a>
+  </footer>
+</body>
+</html>
